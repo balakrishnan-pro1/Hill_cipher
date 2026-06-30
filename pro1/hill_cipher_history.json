@@ -1,0 +1,73 @@
+[
+  {
+    "timestamp": "2026-06-30 09:36:02",
+    "matrix_size": 2,
+    "key_matrix": [
+      [
+        15,
+        14
+      ],
+      [
+        20,
+        5
+      ]
+    ],
+    "plaintext": "This is secret message",
+    "ciphertext": ""
+  },
+  {
+    "timestamp": "2026-06-30 09:37:50",
+    "matrix_size": 2,
+    "key_matrix": [
+      [
+        10,
+        7
+      ],
+      [
+        5,
+        20
+      ]
+    ],
+    "plaintext": "THISISSECRETMESSAGEX",
+    "ciphertext": "FBYKYKAOJMRKSKUIQQTM"
+  },
+  {
+    "timestamp": "2026-06-30 09:37:52",
+    "matrix_size": 2,
+    "key_matrix": [
+      [
+        10,
+        7
+      ],
+      [
+        5,
+        20
+      ]
+    ],
+    "plaintext": "THISISSECRETMESSAGEX",
+    "ciphertext": "FBYKYKAOJMRKSKUIQQTM"
+  },
+  {
+    "timestamp": "2026-06-30 09:39:08",
+    "matrix_size": 3,
+    "key_matrix": [
+      [
+        3,
+        18,
+        21
+      ],
+      [
+        10,
+        11,
+        6
+      ],
+      [
+        21,
+        14,
+        20
+      ]
+    ],
+    "plaintext": "This is very secret",
+    "ciphertext": "NDHEMSYSFMUEGXWSJL"
+  }
+]
